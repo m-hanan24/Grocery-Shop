@@ -1,0 +1,174 @@
+<resources>
+    <string name="app_name">GroceryShop</string>
+    <string name="app_tagline">Fresh organic groceries delivered to your door</string>
+    <string name="splash_loading">Loading fresh aisles…</string>
+
+    <!-- Authentication -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to continue shopping fresh groceries</string>
+    <string name="hint_email">Email Address</string>
+    <string name="hint_email_or_username">Email or Username</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="hint_full_name">Full Name</string>
+    <string name="btn_login">Sign In</string>
+    <string name="btn_register">Create Account</string>
+    <string name="btn_forgot_password">Forgot Password?</string>
+    <string name="no_account_prompt">New to GroceryShop?</string>
+    <string name="have_account_prompt">Already have an account?</string>
+    <string name="demo_account_hint">Demo User: alex@groceryshop.com / password123</string>
+
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Join GroceryShop for daily fresh deals</string>
+
+    <string name="forgot_title">Forgot Password</string>
+    <string name="forgot_subtitle">Enter your registered email to verify your account and reset your password.</string>
+    <string name="btn_verify_email">Verify &amp; Continue</string>
+    <string name="back_to_login">Back to Sign In</string>
+
+    <string name="reset_title">Reset Password</string>
+    <string name="reset_subtitle">Create a strong new password for your account.</string>
+    <string name="hint_new_password">New Password</string>
+    <string name="btn_update_password">Update Password</string>
+
+    <!-- Validation Messages -->
+    <string name="err_empty_name">Please enter your full name.</string>
+    <string name="err_empty_email">Please enter your email address.</string>
+    <string name="err_invalid_email">Please enter a valid email address.</string>
+    <string name="err_empty_password">Please enter your password.</string>
+    <string name="err_short_password">Password must be at least 6 characters.</string>
+    <string name="err_password_mismatch">Passwords do not match.</string>
+    <string name="err_invalid_credentials">Invalid email or password. Please try again.</string>
+    <string name="err_email_exists">An account with this email already exists.</string>
+    <string name="err_email_not_found">No registered account found with that email.</string>
+    <string name="msg_registration_success">Account created! Please sign in.</string>
+    <string name="msg_recovery_verified">Account verified for %1$s. Please set a new password.</string>
+    <string name="msg_password_updated">Password updated successfully! Sign in with your new password.</string>
+
+    <!-- Dashboard & Navigation -->
+    <string name="home_welcome_heading">Welcome Back!</string>
+    <string name="home_welcome_subtitle">Fresh groceries delivered to your door.</string>
+    <string name="welcome_greeting">Hello, %1$s!</string>
+    <string name="welcome_default">Hello, Shopper!</string>
+    <string name="dashboard_banner_title">Farm Fresh Daily</string>
+    <string name="dashboard_banner_subtitle">Up to 25% off organic produce today</string>
+    <string name="search_hint">Search apples, milk, bread…</string>
+    <string name="section_categories">Shop by Category</string>
+    <string name="section_featured">Featured Products</string>
+    <string name="section_popular">Popular Right Now</string>
+    <string name="section_all_products">All Products</string>
+    <string name="btn_see_all">See All</string>
+    <string name="btn_add_to_cart">Add</string>
+    <string name="btn_add_to_cart_full">Add to Cart</string>
+    <string name="all_categories">All</string>
+    <string name="no_products_found">No groceries match your search or filter.</string>
+    <string name="no_favorites_title">No Favorites Yet</string>
+    <string name="no_favorites_subtitle">Tap the heart or options menu on any grocery item to save it here.</string>
+
+    <!-- Tabs -->
+    <string name="tab_home">Home</string>
+    <string name="tab_categories">Categories</string>
+    <string name="tab_favorites">Favorites</string>
+
+    <!-- Menus (Options, Drawer, Context, Popup) -->
+    <string name="menu_home">Home</string>
+    <string name="menu_all_products">All Products</string>
+    <string name="menu_categories">Categories</string>
+    <string name="menu_cart">My Cart</string>
+    <string name="menu_orders">My Orders</string>
+    <string name="menu_favorites">Favorites</string>
+    <string name="menu_profile">My Profile</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_logout">Logout</string>
+
+    <string name="action_view_details">View Details</string>
+    <string name="action_add_to_cart">Add to Cart</string>
+    <string name="action_add_favorites">Add to Favorites</string>
+    <string name="action_remove_favorites">Remove from Favorites</string>
+    <string name="action_edit_quantity">Edit Quantity</string>
+    <string name="action_delete_item">Delete Item</string>
+
+    <!-- Product Details -->
+    <string name="title_product_details">Product Details</string>
+    <string name="label_in_stock">In Stock: %1$d available</string>
+    <string name="label_out_of_stock">Out of Stock</string>
+    <string name="label_description">Description</string>
+    <string name="label_quantity">Quantity</string>
+    <string name="msg_added_to_cart">Added %1$s to cart</string>
+    <string name="msg_added_favorite">Saved %1$s to favorites</string>
+    <string name="msg_removed_favorite">Removed %1$s from favorites</string>
+
+    <!-- Shopping Cart & Checkout -->
+    <string name="title_cart">My Shopping Cart</string>
+    <string name="empty_cart_title">Your cart is empty</string>
+    <string name="empty_cart_subtitle">Explore fresh fruits, dairy, snacks, and bakery items to fill your basket.</string>
+    <string name="btn_shop_now">Start Shopping</string>
+    <string name="label_subtotal">Subtotal</string>
+    <string name="label_delivery_fee">Delivery Fee</string>
+    <string name="label_grand_total">Grand Total</string>
+    <string name="btn_checkout">Proceed to Checkout</string>
+    <string name="msg_item_removed">Removed item from cart</string>
+    <string name="msg_quantity_updated">Updated quantity</string>
+
+    <string name="title_checkout">Checkout</string>
+    <string name="label_order_summary">Order Summary</string>
+    <string name="label_delivery_address">Delivery Address</string>
+    <string name="hint_delivery_address">Enter street address, apt, city</string>
+    <string name="label_payment_method">Payment Method</string>
+    <string name="payment_cash">Cash on Delivery</string>
+    <string name="payment_card">Credit / Debit Card (Simulated)</string>
+    <string name="btn_place_order">Place Order</string>
+    <string name="err_empty_address">Please enter a delivery address.</string>
+    <string name="order_placed_title">Order Placed!</string>
+    <string name="order_placed_message">Thank you! Order #%1$d totaling %2$s has been confirmed.</string>
+    <string name="btn_view_orders">View My Orders</string>
+    <string name="btn_continue_shopping">Continue Shopping</string>
+
+    <!-- Orders -->
+    <string name="title_orders">My Orders</string>
+    <string name="empty_orders_title">No Orders Yet</string>
+    <string name="empty_orders_subtitle">Your completed grocery orders will appear here.</string>
+    <string name="order_number">Order #%1$d</string>
+    <string name="order_status_confirmed">Confirmed</string>
+    <string name="order_items_label">Items: %1$s</string>
+
+    <!-- Profile & Settings -->
+    <string name="title_profile">My Profile</string>
+    <string name="label_account_info">Account Information</string>
+    <string name="label_full_name">Full Name</string>
+    <string name="label_email">Email Address</string>
+    <string name="label_member_status">Member Tier</string>
+    <string name="value_member_status">Fresh Plus Member</string>
+    <string name="btn_logout">Logout</string>
+    <string name="logout_confirm_title">Logout</string>
+    <string name="logout_confirm_msg">Are you sure you want to sign out of GroceryShop?</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_confirm">Confirm</string>
+    <string name="btn_save">Save</string>
+
+    <string name="title_settings">Settings</string>
+    <string name="setting_dark_mode">Dark Mode</string>
+    <string name="setting_dark_mode_desc">Switch between light and night grocery theme</string>
+    <string name="setting_notifications">Order Notifications</string>
+    <string name="setting_notifications_desc">Receive simulated order confirmation alerts</string>
+    <string name="setting_about">About GroceryShop</string>
+    <string name="setting_about_desc">GroceryShop v1.0 • Java &amp; SQLite MAD Project</string>
+
+    <!-- Dialogs & Accessibility -->
+    <string name="dialog_edit_qty_title">Edit Quantity</string>
+    <string name="dialog_delete_title">Remove Item</string>
+    <string name="dialog_delete_msg">Remove %1$s from your cart?</string>
+    <string name="cd_app_logo">GroceryShop Logo</string>
+    <string name="cd_open_drawer">Open Navigation Menu</string>
+    <string name="cd_cart_button">Open Shopping Cart</string>
+    <string name="cd_product_image">Product Image</string>
+    <string name="cd_product_options">More Product Options</string>
+    <string name="cd_favorite_toggle">Toggle Favorite</string>
+    <string name="cd_increase_qty">Increase Quantity</string>
+    <string name="cd_decrease_qty">Decrease Quantity</string>
+    <string name="cd_remove_item">Remove Item</string>
+    <string name="cd_hero_banner">Fresh Groceries Banner</string>
+    <string name="cd_empty_cart">Empty Cart Illustration</string>
+    <string name="cd_order_success">Order Confirmed Illustration</string>
+    <string name="cd_profile_avatar">User Profile Avatar</string>
+</resources>

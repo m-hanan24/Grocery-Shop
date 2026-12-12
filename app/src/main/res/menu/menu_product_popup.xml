@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/popup_view_details"
+        android:title="@string/action_view_details" />
+    <item
+        android:id="@+id/popup_add_to_cart"
+        android:title="@string/action_add_to_cart" />
+    <item
+        android:id="@+id/popup_toggle_favorite"
+        android:title="@string/action_add_favorites" />
+</menu>

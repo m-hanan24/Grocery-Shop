@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Greens (Night Mode) -->
+    <color name="green_primary">#81C784</color>
+    <color name="green_primary_variant">#66BB6A</color>
+    <color name="green_light">#A5D6A7</color>
+    <color name="green_soft">#1B2D1E</color>
+    <color name="green_container">#234227</color>
+    <color name="on_green_container">#D7F4D9</color>
+
+    <!-- Secondary & Accent Colors (Night Mode) -->
+    <color name="accent_orange">#FFB74D</color>
+    <color name="accent_orange_soft">#332614</color>
+    <color name="error_red">#EF9A9A</color>
+    <color name="error_red_soft">#3B1C1C</color>
+
+    <!-- Neutral Surfaces & Text (Night Mode) -->
+    <color name="bg_screen">#101511</color>
+    <color name="bg_surface">#1A221B</color>
+    <color name="bg_surface_variant">#242F25</color>
+    <color name="bg_input">#222B23</color>
+    <color name="divider_color">#2F3D31</color>
+    <color name="text_primary">#E8EFE8</color>
+    <color name="text_secondary">#A8B8AA</color>
+    <color name="text_hint">#7A8A7C</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <!-- Category Card Tints (Night Mode) -->
+    <color name="cat_fruits_bg">#332614</color>
+    <color name="cat_vegetables_bg">#1B2E1E</color>
+    <color name="cat_dairy_bg">#182736</color>
+    <color name="cat_beverages_bg">#331B24</color>
+    <color name="cat_snacks_bg">#332D16</color>
+    <color name="cat_bakery_bg">#2D2420</color>
+</resources>

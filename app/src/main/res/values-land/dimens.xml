@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="hero_banner_height">136dp</dimen>
+    <dimen name="auth_header_height">120dp</dimen>
+    <integer name="product_grid_span">3</integer>
+    <integer name="category_grid_span">3</integer>
+</resources>

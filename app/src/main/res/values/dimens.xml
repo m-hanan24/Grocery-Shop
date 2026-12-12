@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding">16dp</dimen>
+    <dimen name="card_corner_radius">16dp</dimen>
+    <dimen name="card_elevation">2dp</dimen>
+    <dimen name="hero_banner_height">168dp</dimen>
+    <dimen name="product_image_height">112dp</dimen>
+    <dimen name="auth_header_height">180dp</dimen>
+    <integer name="product_grid_span">2</integer>
+    <integer name="category_grid_span">3</integer>
+</resources>
